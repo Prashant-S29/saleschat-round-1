@@ -1,0 +1,32 @@
+You will build a chat app that allows user to provide “username” and then that user can start a chat with any other users on the platform.
+
+real time chat app
+store chat in a map
+
+tech stack
+ - node
+ - vite
+ - socket io
+
+schema {
+    userName: string
+    connectionId: string
+    timestamp: Date
+}
+
+when connected 
+ - store userName and connectionId in a Map 
+    - const connectionPool = new Map() <userName, connectionId> // 2nd screen
+    - 
+
+
+ - single responsibility (abstaction based on components)
+
+
+ {
+    socketId,
+    sender: name,
+    receiver,
+    
+
+ }
